@@ -9,5 +9,5 @@ for key in test_dict:
     if test_dict[key] == x:
         repeat = repeat + 1
 
-print("Frequency of K is : " + str(repeat))
+print("Frequency of 2 is : " + str(repeat))
 
